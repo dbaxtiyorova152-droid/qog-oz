@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> ТОШ · ҚАЙЧИ · ҚОҒОЗ</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars stars-small"></div>
+  <div class="stars stars-medium"></div>
+  <div class="stars stars-large"></div>
+
+  <div class="game-wrapper" id="gameWrapper">
+    <div class="header">
+      <h1>✧ ТОШ · ҚАЙЧИ · ҚОҒОЗ ✧</h1>
+      <div class="theme-switch">
+        <i class="fas fa-sun"></i>
+        <input type="checkbox" id="dayNightToggle">
+        <i class="fas fa-moon"></i>
+      </div>
+    </div>
+
+    <div class="score-panel">
+      <div class="score-card">
+        <div class="score-label">СЕН</div>
+        <div class="score-number" id="playerScore">0</div>
+      </div>
+      <div class="score-card">
+        <div class="score-label">БОТ</div>
+        <div class="score-number" id="botScore">0</div>
+      </div>
+    </div>
+
+    <div class="choices-row">
+      <button class="choice-btn" id="rock"><i class="fas fa-hand-back-fist"></i></button>
+      <button class="choice-btn" id="paper"><i class="fas fa-hand-paper"></i></button>
+      <button class="choice-btn" id="scissors"><i class="fas fa-hand-scissors"></i></button>
+    </div>
+
+    <div class="result-area" id="resultArea">
+      <div class="spinner hidden" id="spinner"></div>
+      <div class="result-content" id="resultContent">
+        <div class="choices-icons">
+          <span class="player-choice-icon" id="playerChoiceIcon"><i class="fas fa-hand-back-fist"></i></span>
+          <span class="vs">VS</span>
+          <span class="computer-choice-icon" id="computerChoiceIcon"><i class="fas fa-hand-back-fist"></i></span>
+        </div>
+        <div class="winner-message" id="winnerMessage">БОШЛАШ УЧУН ТАНЛА</div>
+      </div>
+    </div>
+
+    <button class="restart-btn" id="restartBtn"><i class="fas fa-rotate-right"></i> RESTART</button>
+    <footer>TOSH QAYCHI QOG`OZ · замонавий</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
